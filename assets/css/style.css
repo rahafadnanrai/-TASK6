@@ -1,0 +1,136 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    font-family: 'Segoe UI', Tahoma, sans-serif
+}
+body{
+    max-width:100%;
+    margin:20px auto;
+    padding:0 16px;
+    color:#222;
+    font-weight: 900;
+   
+    background-position:center;
+    background-image: url(../img/02.webp);
+    background-size: cover;
+    
+    background-repeat: no-repeat;
+    z-index: -1;
+    
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:16px
+}
+
+.controls{display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-bottom:16px}
+input,select,button{
+    width:30%;
+    padding:8px;
+    border:2px solid ;
+    border-radius:6px;
+    background: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+input{
+    width:60%;
+}
+.grid{
+    margin: 20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:12px;
+    
+    
+}
+header nav {
+    margin: 20px;
+    width:25vw;
+    font-weight: 900;
+    font-size:30px;
+    
+}
+.card{
+    border:3px solid #e0e0e0;
+    padding:10px;
+    border-radius:8px;
+    background:#fff
+
+}
+.card-img{
+    width:100%;
+    height:140px;
+    object-fit:cover;
+    border-radius:6px
+}
+.card-title{
+    font-size:1.05rem;
+    margin:8px 0}
+.card-price{
+    font-weight:bold;
+    color:#111
+}
+.table-section {
+    margin: 20px;
+    font-style:oblique;
+    border:20px;
+    border-radius: 20px;
+
+}
+
+.table-section table{
+
+    margin: 30px;
+    border-collapse:collapse}
+.table-section th{
+    font-size: x-large;
+    margin-right: 5px;
+    padding:4px;
+    border:2px solid rgba(0, 0, 0, 0.795);
+    text-align:center
+}
+.table-section td{
+    font-size: larger;
+    width:100vw;
+    padding:8px;
+    border:3px solid rgba(0, 0, 0, 0.795);
+    text-align:center
+}
+.form-section form{
+    margin: 20px;
+    display:flex;
+    
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    
+}
+.form-section h2{
+    margin: 20px;
+}
+    .productForm{
+        margin: 20px;
+    }
+dialog{
+    padding:10px;
+    border-radius:8px
+}
+#productForm button{
+    font-weight: 800;
+    font-style:oblique;
+    background: none;
+    border:1px solid black;
+    width: 40%;
+    margin-left: 10px;
+}
+.m-5{
+width: 20%;
+}
